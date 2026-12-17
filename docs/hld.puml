@@ -1,0 +1,31 @@
+@startuml
+skinparam componentStyle rectangle
+skinparam backgroundColor #FFFFFF
+
+actor "Пользователь\n(Аналитик / Исследователь)" as User
+actor "Администратор\n(Разработчик / DevOps)" as Admin
+
+package "Информационно-аналитическая система «Трекер COVID-19»" {
+    component "Веб-интерфейс дашборда\n(Frontend: Plotly / Gradio / Dash)\n- Фильтры (страна, даты, модель)\n- Вкладка «Обзор данных»\n- Вкладка «Результаты анализа»" as Frontend
+    
+    component "Ядро аналитики и ML\n(Backend Analytics: Python, Scikit-learn)\n- Генерация лаговых признаков\n- Модели: Baseline, Ridge, Random Forest\n- Расчёт метрик (MAE, RMSE, R2)" as MLCore
+    
+    component "Модуль загрузки и очистки (ETL)\n(Python, Pandas, NumPy)\n- Валидация схемы и дубликатов\n- Очистка отрицательных значений\n- Расчёт CFR и Recovery Rate" as ETL
+    
+    database "Локальный кэш данных\nи обученных моделей\n(DataFrame / CSV)" as Cache
+}
+
+cloud "Внешний источник данных\nKaggle API (imdevskp/corona-virus-report)" as Kaggle
+cloud "Внешний сервис\nGitHub / Облачный хостинг" as GitHub
+
+User --> Frontend : Просмотр графиков и карт,\nфильтрация, экспорт CSV (HTTPS)
+Admin --> GitHub : Управление кодом (Git),\nнастройка CI/CD и деплой
+Admin --> Frontend : Мониторинг и администрирование
+
+Frontend <--> MLCore : Запрос прогнозов, метрик\nи динамической интерпретации
+Frontend <--> Cache : Чтение отфильтрованных срезов\nи выгрузка CSV
+MLCore <--> Cache : Сохранение и чтение\nпризнаков и предсказаний
+ETL --> Cache : Запись очищенного датасета
+ETL <-- Kaggle : Импорт исходных данных\n(full_grouped.csv)
+GitHub --> Frontend : Публикация и обновление\nверсии приложения
+@enduml
