@@ -27,9 +27,6 @@
 1. Установите зависимости: `pip install pandas numpy scikit-learn plotly dash kagglehub`
 2. Запустите скрипт или блокнот с дашбордом.
 
-## Навигация по разделам
-- [Домашняя страница, страница 1](https://github.com/KirillD-p/project/wiki/Home)
-- [Результаты анализа идей, страница 2](https://github.com/KirillD-p/project/wiki/Ideas)
 
 ## Что умеет продукт сейчас
 
