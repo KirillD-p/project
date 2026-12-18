@@ -7,11 +7,21 @@
 **[Перейти в GitHub Wiki проекта](https://github.com/KirillD-p/project/wiki)**
 
 ### Структура страниц Wiki:
-* **[Home](https://github.com/KirillD-p/project/wiki/Home)** — описание проекта и навигация.
-* **[Ideas](https://github.com/KirillD-p/project/wiki/Ideas)** — описание трёх проектных идей по единому шаблону.
-* **[Evaluation](https://github.com/KirillD-p/project/wiki/Evaluation)** — мультикритериальная оценка идей от трёх экспертов и обоснование выбора победителя.
-* **[Concept](https://github.com/KirillD-p/project/wiki/Concept)** — концепция проекта по SMART, устав, классификация, треугольник ограничений и расчёт экономики (точка безубыточности и NPV).
-* **[Stakeholders](https://github.com/KirillD-p/project/wiki/Stakeholders)** — реестр заинтересованных сторон и матрица «интерес / влияние».
+1. **[Home](https://github.com/KirillD-p/project/wiki/Home)** — общая информация о проекте, команда и навигация.
+2. **[Ideas](https://github.com/KirillD-p/project/wiki/Ideas)** — описание трёх сгенерированных проектных идей по единому шаблону.
+3. **[Evaluation](https://github.com/KirillD-p/project/wiki/Evaluation)** — экспертная оценка идей по весовым критериям, расчёт средних баллов и обоснование выбора победителя.
+4. **[Concept](https://github.com/KirillD-p/project/wiki/Concept)** — концепция проекта по SMART, устав, классификация, ограничения и расчёт экономики (точка безубыточности и NPV).
+5. **[Stakeholders](https://github.com/KirillD-p/project/wiki/Stakeholders)** — реестр заинтересованных сторон и матрица «интерес / влияние».
+6. **[Team](https://github.com/KirillD-p/project/wiki/Team)** — состав команды, RACI-матрица и должностные инструкции участников.
+7. **[Development](https://github.com/KirillD-p/project/wiki/Development)** — обоснование модели жизненного цикла, процесс работы команды (Scrum/Kanban), Definition of Done и правила работы с Kanban-доской.
+8. **[Requirements](https://github.com/KirillD-p/project/wiki/Requirements)** — функциональные требования, ссылки на страницы ключевых функций и 12 пользовательских сценариев (Use Cases).
+9. **[Non-functional-requirements](https://github.com/KirillD-p/project/wiki/Non‐functional‐requirements)** — измеримые нефункциональные требования по 8 категориям качества.
+10. **[Architecture](https://github.com/KirillD-p/project/wiki/Architecture)** — архитектура высокого уровня (HLD-диаграмма PlantUML, исходный скрипт и описание компонентов).
+11. **[WBS (Work Breakdown Structure)](https://github.com/KirillD-p/project/wiki/WBS-(Work-Breakdown-Structure))** — структурная декомпозиция проекта в 3 уровня, связанная с бэклогом задач (Issues).
+12. **[Estimation](https://github.com/KirillD-p/project/wiki/Estimation)** — оценка трудозатрат (Planning Poker, PERT), правило перевода часов в дни, критический путь (CPM) и расписание проекта.
+13. **[Budget](https://github.com/KirillD-p/project/wiki/Budget)** — бюджет проекта «снизу-вверх» (Google Sheets), распределение по этапам, ДДС и анализ освоенного объёма (EVM).
+14. **[Pages](https://github.com/KirillD-p/project/wiki/Pages)** — публикация пользовательской документации через GitHub Actions на GitHub Pages и структура раздела `docs/`.
+15. **[Defense](https://github.com/KirillD-p/project/wiki/Defense)** — финальная презентация защиты проекта (`docs/slides.pdf`) и сводные итоги по всем этапам.
 
 ## Экспертная группа
 * **Эксперт 1 (Автор проекта):**  @KirillD-p
